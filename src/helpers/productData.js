@@ -12,12 +12,12 @@ export const categories = [
                 category: "Parent",
                 use: ["Suitable", "Potential use"],
                 meta: {
-                    title: "KPL Blue 7000 WL – Kesar Petroproducts Ltd. | Water Based Coating",
-                    description: "KPL Blue 7000 WL is specially designed for water based emulsion paint systems, providing excellent light fastness and weather resistance.",
-                    keywords: "KPL Blue 7000 WL, Phthalocyanine Pigment Blue 15.0, Water Based Coating, Kesar Petroproducts",
+                    title: "CPC Crude Blue – Kesar Petroproducts Ltd. | Water Based Coating",
+                    description: "CPC Crude Blue is specially designed for water based emulsion paint systems, providing excellent light fastness and weather resistance.",
+                    keywords: "CPC Crude Blue, Phthalocyanine Pigment Blue 15.0, Water Based Coating, Kesar Petroproducts",
                     author: "Kesar Petroproducts Ltd.",
                     robots: "index,follow",
-                },
+                },   
             },
             {
                 slug: "activated-crude-cpc-blue",
@@ -29,9 +29,9 @@ export const categories = [
                 category: "Parent",
                 use: ["Suitable", "Potential use"],
                 meta: {
-                    title: "KPL Blue 7001 L – Kesar Petroproducts Ltd. | Universal Stainer Coating",
-                    description: "KPL Blue 7001 L is suitable for universal stainer systems, compatible with solvent and water based coatings, and various industrial applications.",
-                    keywords: "KPL Blue 7001 L, Phthalocyanine Pigment Blue 15.1, Universal Stainer Coating, Kesar Petroproducts",
+                    title: "Activated Crude CPC Blue – Kesar Petroproducts Ltd. | Universal Stainer Coating",
+                    description: "Activated Crude CPC Blue is suitable for universal stainer systems, compatible with solvent and water based coatings, and various industrial applications.",
+                    keywords: "Activated Crude CPC Blue, Phthalocyanine Pigment Blue 15.1, Universal Stainer Coating, Kesar Petroproducts",
                     author: "Kesar Petroproducts Ltd.",
                     robots: "index,follow",
                 },
@@ -288,7 +288,7 @@ export const categories = [
                 Properties: ["Light Fastness Full Tone / RT: 8/8", "Weather Fastness Full Tone / RT: 5/5", "Heat Stability (°C): 160", "Overspray: 5/5"],
                 shades: ["#18193C", "#4464BA"],
                 msds: `https://cdn.kesarpetroproducts.com/msds-tds/MSDS/MSDS Coating All Grades/MSDS KPL Blue 7000WL.pdf`,
-                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/2_Coating/KPL Blue 7000WL.pdf`,
+                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/2_Coating/TDS KPL Blue 7000 WL.pdf`,
                 category: "Coating",
                 use: ["Suitable", "Potential use"],
                 meta: {
@@ -313,7 +313,7 @@ export const categories = [
                 Properties: ["Light Fastness Full Tone / RT: 8/8", "Weather Fastness Full Tone / RT: 5/5", "Heat Stability (°C): 260", "Overspray: 5/5"],
                 shades: ["#18193C", "#2640A5"],
                 msds: `https://cdn.kesarpetroproducts.com/msds-tds/MSDS/MSDS Coating All Grades/MSDS KPL Blue 7001L.pdf`,
-                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/2_Coating/KPL Blue 7001 L.pdf`,
+                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/2_Coating/TDS KPL Blue 7001 L.pdf`,
                 category: "Coating",
                 use: ["Suitable", "Potential use"],
                 meta: {
@@ -336,7 +336,7 @@ export const categories = [
                 Properties: ["Light Fastness Full Tone / RT: 8/8", "Weather Fastness Full Tone / RT: 5/5", "Heat Stability (°C): 260", "Overspray: 5/5"],
                 shades: ["#2C2681", "#3565B9"],
                 msds: `https://cdn.kesarpetroproducts.com/msds-tds/MSDS/MSDS Coating All Grades/MSDS KPL Blue 7003L.pdf`,
-                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/2_Coating/KPL Blue 7003 L.pdf`,
+                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/2_Coating/TDS KPL Blue 7003 L.pdf`,
                 category: "Coating",
                 use: ["Suitable", "Potential use"],
                 meta: {
@@ -389,7 +389,7 @@ export const categories = [
                 Properties: ["Light Fastness Full Tone / RT: 8/8", "Weather Fastness Full Tone / RT: 5/5", "Heat Stability (°C): 160", "Overspray: N/A"],
                 shades: ["#2640A5", "#2640A5"],
                 msds: `https://cdn.kesarpetroproducts.com/msds-tds/MSDS/MSDS Plastic All Grades/MSDS KPL Blue 7000 DD.pdf`,
-                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/3_Plastic/KPL Blue 7000 DD.pdf`,
+                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/3_Plastic/TDS KPL Blue 7000 DD.pdf`,
                 category: "Plastic",
                 use: ["Suitable", "Potential use"],
                 meta: {
@@ -673,7 +673,7 @@ export const categories = [
                 Properties: ["Light Fastness Full Tone / RT: 8/8", "Weather Fastness Full Tone / RT: 5/5", "Heat Stability (°C): 160", "Overspray: N/A"],
                 shades: ["#2C2681", "#3565B9"],
                 msds: `https://cdn.kesarpetroproducts.com/msds-tds/MSDS/MSDS Plastic All Grades/MSDS KPL Blue 7003 DD.pdf`,
-                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/3_Plastic/KPL Blue 7003 DD.pdf`,
+                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/3_Plastic/TDS KPL Blue 7003 DD.pdf`,
                 category: "Plastic",
                 use: ["Suitable", "Potential use"],
                 meta: {
@@ -879,7 +879,7 @@ export const categories = [
                 }],
                 shades: ["#00A02C", "#5BDE69"],
                 msds: `https://cdn.kesarpetroproducts.com/msds-tds/MSDS/MSDS Universal All Grades/MSDS KPL Green 9000 U.pdf`,
-                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/5_Universal/KPL Green 9000 U.pdf`,
+                tds: `https://cdn.kesarpetroproducts.com/msds-tds/TDS/5_Universal/TDS KPL Green 9000 U.pdf`,
                 category: "Universal",
                 use: ["Suitable", "Potential use"],
                 meta: {
